@@ -30,6 +30,8 @@ The project covers the complete application delivery lifecycle, from AWS infrast
 
 ## 🏗️ Project Architecture
 
+![observe](screenshots/devsecops.png)
+
 ```text
                   DEVELOPER
                       |
