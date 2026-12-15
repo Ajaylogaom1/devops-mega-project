@@ -742,6 +742,40 @@ Through this project, I gained practical experience in:
 
 ---
 
+## 📸 Project Screenshots
+
+### 1. AWS Infrastructure
+
+
+
+
+
+
+
+### 2. Jenkins CI/CD Pipeline
+
+
+
+### 3. Docker Hub
+
+
+
+### 4. ArgoCD – GitOps Deployment
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## 👨‍💻 Author
 
 **Ajay**
