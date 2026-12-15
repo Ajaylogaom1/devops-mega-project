@@ -744,7 +744,7 @@ Through this project, I gained practical experience in:
 
 ## 📸 Project Screenshots
 
-
+![AWS Infrastructure](screenshots/aws1.png)
 
 ## 👨‍💻 Author
 
