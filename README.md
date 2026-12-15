@@ -744,7 +744,24 @@ Through this project, I gained practical experience in:
 
 ## 📸 Project Screenshots
 
-![AWS Infrastructure](screenshots/aws1.png)
+![AWS Infrastructure](screenshots/terra1.png)
+![jenkins](screenshots/j1.png)
+![jenkins](screenshots/j2.png)
+![jenkins](screenshots/j10.png)
+![jenkins](screenshots/j11.png)
+![docker](screenshots/dockerhub.png)
+![docker](screenshots/git1.png)
+![sonar](screenshots/sonar.png)
+![argo](screenshots/argo.png)
+![argo](screenshots/argocd2.png)
+![expose](screenshots/web.png)
+![expose](screenshots/web1.png)
+![observe](screenshots/promutus1.png)
+![observe](screenshots/grafana2.png)
+![observe](screenshots/grafana3.png)
+![observe](screenshots/grafana4.png)
+![observe](screenshots/grafana5.png)
+
 
 ## 👨‍💻 Author
 
